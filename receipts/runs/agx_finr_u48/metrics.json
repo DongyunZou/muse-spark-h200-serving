@@ -1,0 +1,114 @@
+{
+ "records_total": 3544,
+ "profiled": 3012,
+ "warmup": 531,
+ "errors": 1,
+ "error_cats": {
+  "InvalidInferenceResultError": 1
+ },
+ "duration_s": 1815.5,
+ "tok_s_per_gpu": 29667.6,
+ "out_tok_s_per_gpu": 205.0,
+ "itl_p90_ms": 13.832,
+ "itl_p50_ms": 9.121,
+ "ttft_p90_s": 5.86,
+ "ttft_p50_s": 0.774,
+ "mean_isl": 142072,
+ "max_isl": 758251,
+ "mean_osl": 988.3,
+ "sampling_fields_in_inputs": {},
+ "itl_pcts_ms": {
+  "10": 5.39,
+  "50": 9.12,
+  "75": 11.15,
+  "90": 13.83,
+  "95": 17.28,
+  "99": 42.94,
+  "100": 237.71
+ },
+ "itl_frac_over_ms": {
+  "10": 0.377,
+  "16.9": 0.056,
+  "24.2": 0.022,
+  "33": 0.014
+ },
+ "itl_p90_by_osl": {
+  "osl2-64": [
+   100,
+   10.15
+  ],
+  "osl64-256": [
+   966,
+   13.86
+  ],
+  "osl256-1024": [
+   1215,
+   14.46
+  ],
+  "osl1024-inf": [
+   722,
+   13.51
+  ]
+ },
+ "srv": {
+  "srv_cached_device": 300580363.0,
+  "srv_cached_host": 109911225.0,
+  "srv_accept_len": 3.4809,
+  "srv_full_pool": 6097778.0,
+  "srv_swa_pool": 914666.0,
+  "srv_cache_hit_rate_gauge": 0.8354,
+  "dist_run": {
+   "avg": 16.026,
+   "p50": 18.0,
+   "p90": 23.0,
+   "max": 24.0
+  },
+  "dist_queue": {
+   "avg": 2.427,
+   "p50": 0.0,
+   "p90": 9.0,
+   "max": 19.0
+  },
+  "dist_full_use": {
+   "avg": 0.502,
+   "p50": 0.55,
+   "p90": 0.77,
+   "max": 0.99
+  },
+  "dist_swa_use": {
+   "avg": 0.09,
+   "p50": 0.087,
+   "p90": 0.152,
+   "max": 0.275
+  },
+  "dist_retracted": {
+   "avg": 0.0,
+   "p50": 0.0,
+   "p90": 0.0,
+   "max": 0.0
+  },
+  "dist_paused": {
+   "avg": 0.0,
+   "p50": 0.0,
+   "p90": 0.0,
+   "max": 0.0
+  },
+  "srv_evicted_tokens": 114756779.0,
+  "srv_idle_s": 1.4,
+  "srv_verify_calls": 849880.0,
+  "passes_decode_cuda_graph": 59568.0,
+  "passes_prefill_cuda_graph": 1955.0,
+  "passes_prefill_none": 3.0,
+  "stage_s_chunked_prefill": 302.9,
+  "stage_s_prefill_forward": 1355.6,
+  "stage_s_request_process": 0.1,
+  "srv_load_back_kv": 96368963.0,
+  "srv_load_back_swa": 1757740.0,
+  "log_retract_lines": 0,
+  "log_oom_abort_lines": 0,
+  "boot_swa": "914666",
+  "boot_line": "max_total_num_tokens=6097778, chunked_prefill_size=32768, max_prefill_tokens=32768, max_running_requests=24, context_len=1048576, available_gpu_mem=21.84 GB"
+ },
+ "prefill_share_approx": 0.914,
+ "srv_cached_share": 0.9593
+}
